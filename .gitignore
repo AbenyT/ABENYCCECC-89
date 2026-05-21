@@ -1,0 +1,8 @@
+*.csv
+*.xlsx
+data/raw/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+env/
